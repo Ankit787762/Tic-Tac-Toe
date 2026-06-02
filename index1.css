@@ -1,0 +1,37 @@
+h1{
+    text-align:center;
+}
+body{
+    background: black;
+}
+.box1{
+    width: 800px;
+    height: 400px;
+    background-color: aquamarine;
+    margin: auto;
+    padding: 2%;
+    box-sizing: border-box;  
+    /* padding ke baad layout perfect rahe */
+}
+
+.box2{
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* input ke beech ka gap */
+    padding: 20px; /* box2 ke andar space */
+    margin-bottom: 20px; /* box3 se distance */
+    align-items: center; 
+}
+
+input{
+    margin: 0; /* unnecessary margin hatao */
+}
+
+.box3{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    height: 40%;
+    align-items: center;
+}
